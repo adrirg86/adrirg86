@@ -48,15 +48,15 @@ Scripting        ██████░░░░░  Bash · Python (básico)
 | Herramienta / Proyecto | Descripción |
 | :--- | :--- |
 | 🟢 **[HackTheBox](https://github.com/adrirg86/HackTheBox)** | Máquinas activas + write-ups documentados |
-| 🟢 **[DockerLabs](https://github.com/adrirg86/DockerLabs)** | Resoluciones paso a paso y despliegue de laboratorios |
-| 🟢 **[TryHackMe](https://github.com/adrirg86/TryHackMe)** | Salas completadas y writeups con metodología clara |
+| 🔴 **[DockerLabs](https://github.com/adrirg86/DockerLabs)** | Resoluciones paso a paso y despliegue de laboratorios |
+| 🔴 **[TryHackMe](https://github.com/adrirg86/TryHackMe)** | Salas completadas y writeups con metodología clara |
 | 🐍 **[Python para Ciberseguridad](https://github.com/adrirg86/Fundamentos-de-Python-para-Ciberseguridad)** | Scripts, herramientas y automatizaciones de seguridad (Redes, Web, Criptografía) |
 | 🛡️ **[Fundamentos de Ciberseguridad](https://github.com/adrirg86/Fundamentos-de-Ciberseguridad/tree/main)** | Conceptos clave, metodologías de análisis y principios esenciales de la seguridad |
 
 
 ## Repositorios
 
-### 🔴 [HackTheBoxLABS](https://github.com/adrirg86/HackTheBoxLABS)
+### 🟢 [HackTheBoxLABS](https://github.com/adrirg86/HackTheBoxLABS)
 Write-ups detallados de máquinas HTB. Cadenas de explotación completas, desde reconocimiento hasta root.
 
 ### 🟠 [DockerLabs](https://github.com/adrirg86/DockerLabs)
